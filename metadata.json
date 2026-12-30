@@ -1,0 +1,6 @@
+{
+  "name": "CAR RACING NEPAL",
+  "description": "A realistic single-player 3D Himalayan car racing game set across six iconic Nepal locations with dynamic day-to-night mountain roads, bridges, villages, rivers, coins, stars, levels, and synthesized engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
